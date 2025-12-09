@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+<!-- Include this script tag or install `@tailwindplus/elements` via npm: -->
+<!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script> -->
+<nav class="relative bg-gray-800">
+  <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
+    <div class="relative flex h-16 items-center justify-between">
+      <div class="absolute inset-y-0 left-0 flex items-center sm:hidden">
+        <!-- Mobile menu button-->
+        <button type="button" command="--toggle" commandfor="mobile-menu" class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-white/5 hover:text-white focus:outline-2 focus:-outline-offset-1 focus:outline-indigo-500">
+          <span class="absolute -inset-0.5"></span>
+          <span class="sr-only">Open main menu</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 in-aria-expanded:hidden">
+            <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 not-in-aria-expanded:hidden">
+            <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="flex flex-1 items-center justify-center sm:items-stretch sm:justify-start">
+        <div class="flex shrink-0 items-center">
+          <img src="aaset/logo.avif" alt="Your Company" class="h-8 w-auto" />
+        </div>
+        <div class="hidden sm:ml-6 sm:block">
+          <div class="flex space-x-4">
+            <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
+            <a href="inhdex.html" aria-current="page" class="rounded-md bg-gray-900 px-3 py-2 text-sm font-medium text-white">Home</a>
+            <a href="About.html" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">About</a>
+            <a href="Portfolio.html" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Portfolio</a>
+             <a href="Project.html" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Project</a>
+            <a href="Contact.html" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div class="absolute inset-y-0 right-0 flex items-center pr-2 sm:static sm:inset-auto sm:ml-6 sm:pr-0">
+        <button type="button" class="relative rounded-full p-1 text-gray-400 focus:outline-2 focus:outline-offset-2 focus:outline-indigo-500">
+          <span class="absolute -inset-1.5"></span>
+          <span class="sr-only">View notifications</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6">
+            <path d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+
+        <!-- Profile dropdown -->
+        <el-dropdown class="relative ml-3">
+          <button class="relative flex rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500">
+            <span class="absolute -inset-1.5"></span>
+            <span class="sr-only">Open user menu</span>
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80" alt="" class="size-8 rounded-full bg-gray-800 outline -outline-offset-1 outline-white/10" />
+          </button>
+
+          <el-menu anchor="bottom end" popover class="w-48 origin-top-right rounded-md bg-white py-1 shadow-lg outline outline-black/5 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in">
+            <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:outline-hidden">Your profile</a>
+            <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:outline-hidden">Settings</a>
+            <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:outline-hidden">Sign out</a>
+          </el-menu>
+        </el-dropdown>
+      </div>
+    </div>
+  </div>
+
+  <el-disclosure id="mobile-menu" hidden class="block sm:hidden">
+    <div class="space-y-1 px-2 pt-2 pb-3">
+      <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
+      <a href="inhdex.html" aria-current="page" class="block rounded-md bg-gray-900 px-3 py-2 text-base font-medium text-white">Home</a>
+      <a href="About.html" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">About</a>
+      <a href="Portfolio.html" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Portfolio</a>
+      <a href="Project.html" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Project</a>
+      <a href="Contact.html" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Contact</a>
+    </div>
+    </div>
+  </el-disclosure>
+</nav>
+
+
+<!-- =================== PAGE HEADER =================== -->
+<section class="py-20 bg-gray-900 text-white text-center">
+    <h1 class="text-5xl font-bold">About Me</h1>
+    <p class="text-gray-300 mt-4 text-lg">My Story, My Values & My Journey</p>
+</section>
+
+
+
+<!-- =================== DETAILED INTRODUCTION =================== -->
+<section class="container mx-auto max-w-5xl px-6 py-20 grid md:grid-cols-2 gap-12 items-center">
+
+    <!-- Photo -->
+    <div class="flex justify-center">
+        <img src="aaset/man-2.jpg"
+             class="w-72 h-72 rounded-xl shadow-xl object-cover border-2 border-gray-300">
+    </div>
+
+    <!-- Text -->
+    <div>
+        <h2 class="text-3xl font-semibold mb-4">Who I Am</h2>
+
+        <p class="text-gray-700 leading-relaxed text-lg">
+            I’m a passionate digital designer and frontend developer who loves turning creative ideas 
+            into clean, functional and visually engaging digital experiences.  
+            My journey began with a curiosity for colors, shapes, and interactive design, which 
+            eventually evolved into a career in UI/UX and frontend development.
+        </p>
+
+        <p class="text-gray-700 mt-4 leading-relaxed text-lg">
+            I enjoy working on modern interfaces, building responsive websites, and creating intuitive 
+            user experiences. Every project I work on is a chance to learn, innovate, and create 
+            something meaningful.
+        </p>
+    </div>
+</section>
+
+
+
+<!-- =================== CORE VALUES / PHILOSOPHY =================== -->
+<section class="bg-white py-20 shadow-inner">
+    <div class="container mx-auto max-w-4xl px-6 text-center">
+
+        <h2 class="text-3xl font-semibold mb-10">My Core Values</h2>
+
+        <div class="grid md:grid-cols-3 gap-10">
+
+            <div class="p-8 bg-gray-50 rounded-xl shadow hover:shadow-xl transition">
+                <h3 class="text-xl font-semibold mb-3 text-blue-500">Creativity</h3>
+                <p class="text-gray-600">
+                    I love crafting designs that stand out and communicate clearly with users.
+                </p>
+            </div>
+
+            <div class="p-8 bg-gray-50 rounded-xl shadow hover:shadow-xl transition">
+                <h3 class="text-xl font-semibold mb-3 text-green-500">Growth</h3>
+                <p class="text-gray-600">
+                    Learning something new every day and constantly improving my work drives me.
+                </p>
+            </div>
+
+            <div class="p-8 bg-gray-50 rounded-xl shadow hover:shadow-xl transition">
+                <h3 class="text-xl font-semibold mb-3 text-purple-500">Discipline</h3>
+                <p class="text-gray-600">
+                    Great work requires focus, consistency, and responsibility.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- =================== FULL SKILLSET MATRIX =================== -->
+<section class="container mx-auto px-6 py-20 max-w-6xl">
+
+    <h2 class="text-3xl font-semibold text-center mb-12">Full Skillset</h2>
+
+    <div class="grid md:grid-cols-3 gap-12">
+
+        <!-- Technical Skills -->
+        <div>
+            <h3 class="text-xl font-semibold mb-4 text-blue-600">Technical Skills</h3>
+            <ul class="space-y-3 text-gray-700">
+                <li>HTML5 / CSS3 / JavaScript</li>
+                <li>React / Next.js</li>
+                <li>Tailwind CSS / Bootstrap</li>
+                <li>Node.js / Express</li>
+                <li>Responsive Design</li>
+                <li>REST API Integration</li>
+            </ul>
+        </div>
+
+        <!-- Design Skills -->
+        <div>
+            <h3 class="text-xl font-semibold mb-4 text-pink-600">Design Tools</h3>
+            <ul class="space-y-3 text-gray-700">
+                <li>Figma</li>
+                <li>Adobe XD</li>
+                <li>Photoshop</li>
+                <li>Illustrator</li>
+                <li>Wireframing</li>
+                <li>UI Style Guidelines</li>
+            </ul>
+        </div>
+
+        <!-- Soft Skills -->
+        <div>
+            <h3 class="text-xl font-semibold mb-4 text-green-600">Soft Skills</h3>
+            <ul class="space-y-3 text-gray-700">
+                <li>Communication</li>
+                <li>Time Management</li>
+                <li>Problem Solving</li>
+                <li>Leadership</li>
+                <li>Team Collaboration</li>
+                <li>Critical Thinking</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- =================== TIMELINE =================== -->
+<section class="bg-gray-900 py-20 text-white">
+    <div class="container mx-auto px-6 max-w-4xl">
+
+        <h2 class="text-3xl font-semibold text-center mb-12">My Journey</h2>
+
+        <div class="border-l-2 border-gray-600 pl-6 space-y-12">
+
+            <!-- Timeline Item -->
+            <div>
+                <h3 class="text-xl font-semibold">Frontend Developer — ABC Agency</h3>
+                <p class="text-blue-400 text-sm">2023 – Present</p>
+                <p class="text-gray-300 mt-2">
+                    Building responsive websites, dashboards, and modern UI features for global clients.
+                </p>
+            </div>
+
+            <!-- Timeline Item -->
+            <div>
+                <h3 class="text-xl font-semibold">UI/UX Designer — Creative Studio</h3>
+                <p class="text-blue-400 text-sm">2021 – 2023</p>
+                <p class="text-gray-300 mt-2">
+                    Designed mobile app interfaces, brand systems, and user-centered layouts.
+                </p>
+            </div>
+
+            <!-- Timeline Item -->
+            <div>
+                <h3 class="text-xl font-semibold">Bachelor in Computer Science</h3>
+                <p class="text-blue-400 text-sm">2018 – 2021</p>
+                <p class="text-gray-300 mt-2">
+                    Studied software development, web technologies, algorithm design and UI engineering.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- =================== RESUME BUTTON =================== -->
+<section class="py-20 text-center">
+    <h2 class="text-3xl font-semibold mb-4">Download My Resume</h2>
+    <p class="text-gray-600 mb-6">Get a copy of my updated CV for job applications or collaborations.</p>
+
+    <a href="resume.pdf" download
+       class="px-10 py-4 bg-blue-600 text-white text-lg rounded-lg shadow hover:bg-blue-700 transition">
+        Download Resume
+    </a>
+</section>
+
+
+
+</body>
+</html>

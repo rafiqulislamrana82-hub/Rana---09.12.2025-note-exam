@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Case Study</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+<nav class="relative bg-gray-800">
+  <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
+    <div class="relative flex h-16 items-center justify-between">
+      <div class="absolute inset-y-0 left-0 flex items-center sm:hidden">
+        <!-- Mobile menu button-->
+        <button type="button" command="--toggle" commandfor="mobile-menu" class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-white/5 hover:text-white focus:outline-2 focus:-outline-offset-1 focus:outline-indigo-500">
+          <span class="absolute -inset-0.5"></span>
+          <span class="sr-only">Open main menu</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 in-aria-expanded:hidden">
+            <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 not-in-aria-expanded:hidden">
+            <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="flex flex-1 items-center justify-center sm:items-stretch sm:justify-start">
+        <div class="flex shrink-0 items-center">
+          <img src="aaset/logo.avif" alt="Your Company" class="h-8 w-auto" />
+        </div>
+        <div class="hidden sm:ml-6 sm:block">
+          <div class="flex space-x-4">
+            <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
+            <a href="inhdex.html" aria-current="page" class="rounded-md bg-gray-900 px-3 py-2 text-sm font-medium text-white">Home</a>
+            <a href="About.html" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">About</a>
+            <a href="Portfolio.html" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Portfolio</a>
+             <a href="Project.html" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Project</a>
+            <a href="Contact.html" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div class="absolute inset-y-0 right-0 flex items-center pr-2 sm:static sm:inset-auto sm:ml-6 sm:pr-0">
+        <button type="button" class="relative rounded-full p-1 text-gray-400 focus:outline-2 focus:outline-offset-2 focus:outline-indigo-500">
+          <span class="absolute -inset-1.5"></span>
+          <span class="sr-only">View notifications</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6">
+            <path d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+
+        <!-- Profile dropdown -->
+        <el-dropdown class="relative ml-3">
+          <button class="relative flex rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500">
+            <span class="absolute -inset-1.5"></span>
+            <span class="sr-only">Open user menu</span>
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80" alt="" class="size-8 rounded-full bg-gray-800 outline -outline-offset-1 outline-white/10" />
+          </button>
+
+          <el-menu anchor="bottom end" popover class="w-48 origin-top-right rounded-md bg-white py-1 shadow-lg outline outline-black/5 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in">
+            <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:outline-hidden">Your profile</a>
+            <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:outline-hidden">Settings</a>
+            <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:outline-hidden">Sign out</a>
+          </el-menu>
+        </el-dropdown>
+      </div>
+    </div>
+  </div>
+
+  <el-disclosure id="mobile-menu" hidden class="block sm:hidden">
+    <div class="space-y-1 px-2 pt-2 pb-3">
+      <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
+      <a href="inhdex.html" aria-current="page" class="block rounded-md bg-gray-900 px-3 py-2 text-base font-medium text-white">Home</a>
+      <a href="About.html" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">About</a>
+      <a href="Portfolio.html" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Portfolio</a>
+      <a href="Project.html" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Project</a>
+      <a href="Contact.html" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Contact</a>
+    
+      
+    </div>
+    </div>
+  </el-disclosure>
+</nav>
+
+<!-- ================= PAGE HEADER ================= -->
+<section class="py-20 bg-gray-900 text-white text-center">
+    <h1 class="text-5xl font-bold">Project Case Study</h1>
+    <p class="text-gray-300 mt-4 text-lg">Detailed breakdown of the design & development process</p>
+</section>
+
+
+
+<!-- ================= PROJECT OVERVIEW ================= -->
+<section class="container mx-auto px-6 py-20 max-w-5xl">
+
+    <h2 class="text-3xl font-semibold mb-8">Project Overview</h2>
+
+    <div class="grid md:grid-cols-2 gap-10 bg-white p-8 rounded-xl shadow-lg">
+
+        <div>
+            <p class="text-gray-500 mb-1">Client</p>
+            <h3 class="font-semibold text-lg mb-4">Personal Project</h3>
+
+            <p class="text-gray-500 mb-1">Role</p>
+            <h3 class="font-semibold text-lg mb-4">UI/UX Designer & Frontend Developer</h3>
+        </div>
+
+        <div>
+            <p class="text-gray-500 mb-1">Timeline</p>
+            <h3 class="font-semibold text-lg mb-4">Jan 2024 – Feb 2024</h3>
+
+            <p class="text-gray-500 mb-1">Technologies Used</p>
+            <div class="flex flex-wrap gap-2 mt-2">
+                <span class="px-3 py-1 bg-blue-100 text-blue-600 rounded-full text-sm">HTML</span>
+                <span class="px-3 py-1 bg-yellow-100 text-yellow-600 rounded-full text-sm">JavaScript</span>
+                <span class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm">Tailwind CSS</span>
+                <span class="px-3 py-1 bg-pink-100 text-pink-600 rounded-full text-sm">Figma</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- ================= PROBLEM & SOLUTION ================= -->
+<section class="container mx-auto px-6 py-20 max-w-5xl">
+
+    <h2 class="text-3xl font-semibold mb-8">Problem & Solution</h2>
+
+    <div class="bg-white p-8 rounded-xl shadow-lg space-y-6">
+
+        <div>
+            <h3 class="text-2xl font-semibold mb-3 text-red-600">The Problem</h3>
+            <p class="text-gray-700 leading-relaxed">
+                The client lacked a clean and modern personal portfolio website that could effectively showcase
+                skills, experience, and previous work. Their old design was outdated, slow, and lacked structure.
+            </p>
+        </div>
+
+        <div>
+            <h3 class="text-2xl font-semibold mb-3 text-green-600">The Solution</h3>
+            <p class="text-gray-700 leading-relaxed">
+                I designed a fully modern, responsive, and visually structured portfolio website using Tailwind CSS,
+                focusing on typography, color balance, and user flow. The end result was a fast, clean, and
+                professional site optimized for recruiters and clients.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- ================= PROCESS BREAKDOWN ================= -->
+<section class="container mx-auto px-6 py-20 max-w-5xl">
+
+    <h2 class="text-3xl font-semibold mb-10">Process Breakdown</h2>
+
+    <div class="space-y-10">
+
+        <!-- Step 1 -->
+        <div class="bg-white p-8 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold mb-3 text-blue-600">1. Research</h3>
+            <p class="text-gray-700 leading-relaxed">
+                Researched modern portfolio design trends, analyzed competitor portfolios, and identified
+                the content hierarchy needed for maximum clarity.
+            </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="bg-white p-8 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold mb-3 text-blue-600">2. Wireframing</h3>
+            <p class="text-gray-700 leading-relaxed">
+                Created low-fidelity wireframes in Figma focusing on layout, spacing, and content placement
+                for the homepage, about page, and project sections.
+            </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="bg-white p-8 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold mb-3 text-blue-600">3. UI Design</h3>
+            <p class="text-gray-700 leading-relaxed">
+                Designed a clean UI using consistent typography, color palette, and spacing guidelines.
+            </p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="bg-white p-8 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold mb-3 text-blue-600">4. Development</h3>
+            <p class="text-gray-700 leading-relaxed">
+                Built the website using Tailwind CSS and modular HTML structure for clean,
+                maintainable code with responsive breakpoints.
+            </p>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="bg-white p-8 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold mb-3 text-blue-600">5. Testing</h3>
+            <p class="text-gray-700 leading-relaxed">
+                Performed responsiveness testing across mobile, tablet, and desktop.  
+                Ensured proper form validation, hover states, light/dark contrast, and fast loading.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= PROJECT MOCKUPS ================= -->
+<section class="container mx-auto px-6 py-20 max-w-6xl">
+    <h2 class="text-3xl font-semibold text-center mb-12">Project Screenshots</h2>
+
+    <div class="grid md:grid-cols-2 gap-10">
+
+        <img src="https://i.ibb.co/JkQw9Bt/project1.jpg"
+             class="rounded-xl shadow-lg w-full h-80 object-cover">
+
+        <img src="https://i.ibb.co/8YDWt7F/project2.jpg"
+             class="rounded-xl shadow-lg w-full h-80 object-cover">
+
+        <img src="https://i.ibb.co/QMz2K3v/project3.jpg"
+             class="rounded-xl shadow-lg w-full h-80 object-cover">
+
+        <img src="https://i.ibb.co/tY5QF5c/project4.jpg"
+             class="rounded-xl shadow-lg w-full h-80 object-cover">
+
+    </div>
+</section>
+
+
+
+<!-- ================= LIVE & GITHUB LINKS ================= -->
+<section class="py-20 text-center">
+
+    <h2 class="text-3xl font-semibold mb-4">View Project Online</h2>
+    <p class="text-gray-600 mb-8">Check out the live demo or view the full source code.</p>
+
+    <div class="flex justify-center gap-6">
+
+        <a href="#" target="_blank"
+           class="px-8 py-3 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700 transition">
+            Live Preview
+        </a>
+
+        <a href="#" target="_blank"
+           class="px-8 py-3 bg-gray-900 text-white rounded-lg shadow hover:bg-gray-700 transition">
+            GitHub Repo
+        </a>
+
+    </div>
+
+</section>
+
+
+
+</body>
+</html>
